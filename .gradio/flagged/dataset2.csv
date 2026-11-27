@@ -1,0 +1,16 @@
+Meal / Bento Photo (Offline Input),"Reference Label Calories (Optional, for Accuracy Evaluation)",Visual Food Segmentation (ONNX Edge Output),Cooking-Aware Nutrition & Accuracy Evaluation,timestamp
+.gradio\flagged\Meal  Bento Photo (Offline Input)\c58e4c7ea62110c4d326\images.jpg,848,.gradio\flagged\Visual Food Segmentation (ONNX Edge Output)\f92ccbe5e32598029f48\image.webp,"### 🍱 Offline Cooking-Aware Nutrition Report
+| Detected Food Component | Auto-Detected Cooking Method | Portion | Baseline | Calibrated |
+| :--- | :--- | :---: | :---: | :---: |
+| **Grilled Chicken Breast (Lean)** | Grilled / Dry-Roasted | `1.15x` | `175 kcal` | **`221 kcal`** |
+| **Steamed Rice (White / Mixed Grain)** | Steamed / Boiled | `1.08x` | `0 kcal` | **`130 kcal`** |
+| **Braised Egg / Tofu / Sides** | Braised / Pan-Seared | `0.85x` | `95 kcal` | **`101 kcal`** |
+| **Stir-Fried / Steamed Vegetables** | Lightly Cooked / Stir-Fried | `1.15x` | `65 kcal` | **`86 kcal`** |
+
+---
+* **Inference Mode & Latency:** `100% Offline ONNX Runtime` (`50.1 ms` total pipeline)
+* **Baseline Model (Uncalibrated):** `335 kcal`
+* **Improved Model (Texture & Cooking-Aware):** **`538 kcal`** (`+203 kcal` adjustment)
+* **Estimated Macronutrients:** Protein **`50.3g`** | Fat **`18.3g`** | Carbs **`63.9g`**
+
+✅ **Ground-Truth Benchmark (`848 kcal`):** Error reduced from **`60.5%`** to **`36.6%`** (**Accuracy: `63.4%`**)",2026-11-28 00:28:46.626456

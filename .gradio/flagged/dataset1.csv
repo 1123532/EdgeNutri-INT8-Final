@@ -1,0 +1,14 @@
+Upload Food / Bento Image,Official Package Label Calories (Optional Ground Truth),Clean Visual Segmentation (No Cluttered Text),Automatic Dish & Cooking-Method Nutrition Table,timestamp
+.gradio\flagged\Upload Food  Bento Image\a15c7a38cbce525f1cf7\images.jpg,848,.gradio\flagged\Clean Visual Segmentation (No Cluttered Text)\5c721fd5981b05f547b6\image.webp,"### 🍱 Automatic Dish & Cooking-Method Breakdown (100% Offline)
+| Detected Food Item | Auto-Detected Cooking Method | Portion | Baseline | Improved |
+| :--- | :--- | :---: | :---: | :---: |
+| **Stir-Fried Green Vegetables** | Deep-Fried / Golden-Brown | `0.9x` | `85 kcal` | **`126 kcal`** |
+| **Braised Egg & Taiwanese Sausage** | Steamed / Boiled | `0.9x` | `155 kcal` | **`140 kcal`** |
+| **Steamed White Rice (Bento Base)** | Steamed / Boiled | `1.0x` | `0 kcal` | **`215 kcal`** |
+
+---
+* **Baseline Model (Uncalibrated):** `240 kcal`
+* **Improved Model (Auto Cooking-Aware + Portion):** **`481 kcal`** (+241 kcal calibration)
+* **Total Macronutrients:** Protein `15.9g` | Fat `24.4g` | Carbs `58.2g`
+
+✅ **Ground-Truth Accuracy (848 kcal):** Error reduced from **`71.7%`** to **`43.3%`** (**Accuracy: `56.7%`**)!",2026-11-28 00:05:38.014530
